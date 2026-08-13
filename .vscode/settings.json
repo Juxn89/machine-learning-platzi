@@ -1,0 +1,6 @@
+{
+  "files.autoSave": "afterDelay",
+  "editor.cursorBlinking": "expand",
+  "explorer.compactFolders": false,
+  "explorer.autoReveal": true
+}
