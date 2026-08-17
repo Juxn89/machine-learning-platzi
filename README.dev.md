@@ -1,0 +1,2 @@
+- https://seaborn.pydata.org/tutorial
+- https://matplotlib.org/stable/tutorials/index
